@@ -2,7 +2,7 @@
 
 一款用 **纯 HTML5 Canvas** 实现的经典街机坦克游戏 —— 零依赖、单文件、打开即玩。
 
-🎮 **在线试玩**：<https://mayiwenn.github.io/tank-battle/>
+> 🎮 玩法：下载仓库后直接用浏览器打开 `index.html` 即可开始游戏（无需安装任何环境）。
 
 ![标题界面](docs/screenshot-title.png)
 
